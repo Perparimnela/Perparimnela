@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h1 align="center">Perparim Nela</h1>
+<h1 align="center">© Perparim Nela</h1>
 
 <p align="center"><strong>Electrical Technology · Intelligent Systems · Open-Source Innovation</strong></p>
 
@@ -45,7 +45,7 @@ An evolving CV creation platform combining a browser-based editor with a compani
 
 ### XKNX Editor — Albanian Localization
 
-One of my main open-source contributions is [Albanian localization of XKNX Editor](https://github.com/XKNX/xknx-editor/pulls?q=is%3Apr%20author%3APerparimnela%20is%3Amerged), a cross-platform application for engineering and managing KNX building-automation projects.
+One of my main open-source contributions is Albanian localization of [XKNX Editor](https://github.com/XKNX), a cross-platform application for engineering and managing KNX building-automation projects.
 
 My contribution goes beyond direct translation. It involves reviewing interface texts in their actual application context, developing consistent Albanian technical terminology, preserving placeholders and application behavior, and maintaining linguistic accuracy across successive releases.
 
