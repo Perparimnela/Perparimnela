@@ -5,34 +5,68 @@
   </picture>
 </p>
 
-# Hi, I'm Perparim 👋
+<h1 align="center">Perparim Nela</h1>
 
-**Electrician | KNX & Smart Building Enthusiast | Open-Source Contributor**
+<p align="center"><strong>Electrical Technology · Intelligent Systems · Open-Source Innovation</strong></p>
 
-Electrician from Albania 🇦🇱 with a strong interest in electrical installations, KNX technology and intelligent building automation.
+I'm an electrical technician focused on the intersection of electrical technology, software and intelligent infrastructure. My interests span KNX and smart-building automation, advanced connected networks, native macOS software and AI-assisted technologies.
 
-- ⚡ **Electrical installations:** electrician by trade, building up practical experience.
-- 🏠 **KNX & smart buildings:** completed a theoretical KNX course; practical work in building automation is my next step.
-- 🌍 **Open source:** Albanian localization of [XKNX Editor](https://github.com/XKNX/xknx-editor), officially merged into the upstream project.
+I'm interested in how open, interoperable systems can connect devices, platforms and people — and how ideas from different disciplines can combine into practical technology.
+
+Looking ahead, I want to contribute to a more advanced and interconnected technological ecosystem: intelligent infrastructure and networks that can communicate, adapt and evolve as technologies converge.
+
+**Diversity is Brilliant.**
+
+I believe diversity — of perspectives, disciplines and technologies — is a source of innovation. The strongest ideas often emerge when different approaches meet. This belief shapes what I build, what I learn and how I approach the future of technology.
+
+---
+
+## Selected Projects
+
+### dIb KNX
+
+A macOS application for inspecting KNX project files, applying structured technical validation rules and generating detailed reports. Its ongoing development is expanding toward persistent project management and a multilingual environment for KNX analysis.
+
+### dib-Emulator
+
+An experimental macOS project exploring a custom runtime for Windows x64 applications, without Wine or virtual machines. Current work focuses on executable analysis, the PE loading architecture and the foundations required for native execution.
+
+### GhostNinja
+
+A native macOS experiment combining a transparent desktop interface with research into a modular analysis engine. Its architecture explores evidence, information fusion, reasoning and visualization.
+
+### Ultra Instinct CV
+
+An evolving CV creation platform combining a browser-based editor with a companion native macOS application. Its focus includes structured CV documents, visual editing and native document and image export.
+
+---
 
 ## Open-Source Contributions
 
-### 🇦🇱 Albanian Localization: XKNX Editor
+### XKNX Editor — Albanian Localization
 
-I implemented the Albanian localization of XKNX Editor, making the software more accessible to Albanian-speaking KNX professionals and users.
+One of my main open-source contributions is the Albanian localization of XKNX Editor, a cross-platform application for engineering and managing KNX building-automation projects.
 
-- Officially accepted and merged into the XKNX project, released with [v0.9.1](https://github.com/XKNX/xknx-editor/releases/tag/xknx-editor-v0.9.1)
-- Pull request: [XKNX/xknx-editor#174](https://github.com/XKNX/xknx-editor/pull/174)
-- Contribution: Albanian interface localization and terminology
+My contribution goes beyond direct translation. It involves reviewing interface texts in their actual application context, developing consistent Albanian technical terminology, preserving placeholders and application behavior, and maintaining linguistic accuracy across successive releases.
+
+**17 Albanian localization pull requests have been merged into the upstream XKNX Editor project**, extending Albanian-language support across multiple features and releases.
+
+I have also contributed to the Albanian localization of the XKNX Editor integration for Home Assistant, helping maintain a consistent language experience across both environments.
+
+Recent contributions: [XKNX Editor #419](https://github.com/XKNX/xknx-editor/pull/419) · [Home Assistant integration #6](https://github.com/XKNX/xknx-editor-ha-integration/pull/6)
+
+---
 
 ## Languages
 
-- 🇦🇱 Albanian: native
-- 🇩🇪 German: B1 (certified)
-- 🇬🇧 English: basic, actively improving
+<p align="center">🇦🇱 &nbsp;&nbsp; 🇩🇪 &nbsp;&nbsp; 🇬🇧</p>
+
+---
 
 ## Shqip
 
-Jam elektricist nga Shqipëria dhe kam interes të veçantë për teknologjinë KNX dhe automatizimin e ndërtesave inteligjente.
-Kam realizuar lokalizimin e XKNX Editor në gjuhën shqipe. Ky kontribut është pranuar dhe integruar në projektin zyrtar open source, duke mundësuar përdorimin e programit edhe në gjuhën shqipe.
-Besoj në teknologji të hapur, bashkëpunim dhe zhvillim të vazhdueshëm.
+Jam teknik i elektroteknikës dhe më tërheq ndërthurja e teknologjisë elektrike, programeve kompjuterike dhe infrastrukturës inteligjente. Interesat e mia shtrihen nga automatizimi i ndërtesave dhe teknologjia KNX, deri te rrjetet e avancuara, sistemet e ndërveprueshme dhe teknologjitë e inteligjencës artificiale.
+
+Synimi im është të kontribuoj në zhvillimin e një ekosistemi teknologjik më të avancuar dhe të ndërlidhur, ku infrastruktura dhe rrjetet inteligjente mund të komunikojnë, përshtaten dhe evoluojnë së bashku me teknologjitë e së ardhmes.
+
+**Diversity is Brilliant** nuk është thjesht një simbol. Është një bindje: diversiteti i ideve, disiplinave dhe perspektivave krijon mundësi; ndërthurja e tyre sjell inovacion; dhe bashkëpunimi hap rrugën drejt së ardhmes.
