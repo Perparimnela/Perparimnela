@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="dib-logo-dark.png">
-    <img src="dib-logo.png" alt="dib: Diversity is Brilliant" width="240">
+    <img src="dib-logo.png" alt="dib: Diversity is Brilliant" width="480">
   </picture>
 </p>
 
