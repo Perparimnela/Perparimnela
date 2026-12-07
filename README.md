@@ -68,3 +68,24 @@ Përfaqësoj Elektroteknikën dhe më tërheq ndërthurja e teknologjisë elektr
 Synimi im është të kontribuoj në zhvillimin e një ekosistemi teknologjik më të avancuar dhe të ndërlidhur, ku infrastruktura dhe rrjetet inteligjente mund të komunikojnë, përshtaten dhe evoluojnë së bashku me teknologjitë e së ardhmes.
 
 **Diversity is Brilliant** nuk është thjesht një simbol. Është një bindje: diversiteti i ideve, disiplinave dhe perspektivave krijon mundësi; ndërthurja e tyre sjell inovacion; dhe bashkëpunimi hap rrugën drejt së ardhmes.
+
+---
+
+## Deutsch
+
+Ich stehe für Elektrotechnik und interessiere mich besonders für das Zusammenspiel von Elektrotechnik, Software und intelligenter Infrastruktur. Meine Interessen reichen von der Gebäudeautomation und KNX-Technologie über fortschrittliche Netzwerke und interoperable Systeme bis hin zu Technologien der künstlichen Intelligenz.
+
+Mein Ziel ist es, zur Entwicklung eines fortschrittlicheren und stärker vernetzten technologischen Ökosystems beizutragen, in dem intelligente Infrastrukturen und Netzwerke miteinander kommunizieren, sich anpassen und sich gemeinsam mit den Technologien der Zukunft weiterentwickeln können.
+
+**Diversity is Brilliant** ist für mich mehr als ein Symbol. Es ist eine Überzeugung: Die Vielfalt von Ideen, Disziplinen und Perspektiven schafft Möglichkeiten; ihr Zusammenspiel bringt Innovation hervor; und Zusammenarbeit öffnet den Weg in die Zukunft.
+
+---
+
+## English
+
+I represent the field of electrical engineering and am drawn to the intersection of electrical technology, software, and intelligent infrastructure. My interests range from building automation and KNX technology to advanced networks, interoperable systems, and artificial intelligence technologies.
+
+My aim is to contribute to the development of a more advanced and interconnected technological ecosystem, where intelligent infrastructure and networks can communicate, adapt, and evolve alongside the technologies of the future.
+
+**Diversity is Brilliant** is more than a symbol to me. It is a belief: diversity of ideas, disciplines, and perspectives creates opportunities; bringing them together drives innovation; and collaboration opens the way to the future.
+
