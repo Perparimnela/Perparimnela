@@ -63,7 +63,7 @@ Recent contributions: [XKNX Editor #419](https://github.com/XKNX/xknx-editor/pul
 
 ## Shqip
 
-Jam teknik i elektroteknikës dhe më tërheq ndërthurja e teknologjisë elektrike, programeve kompjuterike dhe infrastrukturës inteligjente. Interesat e mia shtrihen nga automatizimi i ndërtesave dhe teknologjia KNX, deri te rrjetet e avancuara, sistemet e ndërveprueshme dhe teknologjitë e inteligjencës artificiale.
+Përfaqësoj Elektroteknikën dhe më tërheq ndërthurja e teknologjisë elektrike, programeve kompjuterike dhe infrastrukturës inteligjente. Interesat e mia shtrihen nga automatizimi i ndërtesave dhe teknologjia KNX, deri te rrjetet e avancuara, sistemet e ndërveprueshme dhe teknologjitë e inteligjencës artificiale.
 
 Synimi im është të kontribuoj në zhvillimin e një ekosistemi teknologjik më të avancuar dhe të ndërlidhur, ku infrastruktura dhe rrjetet inteligjente mund të komunikojnë, përshtaten dhe evoluojnë së bashku me teknologjitë e së ardhmes.
 
