@@ -67,16 +67,15 @@ A private, independent research initiative exploring the KNX ecosystem and oppor
 
 ### XKNX Editor — Albanian Localization
 
-One of my main open-source contributions is Albanian localization of [XKNX Editor](https://github.com/XKNX/xknx-editor), a cross-platform application for engineering and managing KNX building-automation projects.
+One of my main open-source contributions is the Albanian localization of [XKNX Editor](https://github.com/XKNX/xknx-editor), a cross-platform application for engineering and managing KNX building-automation projects.
 
-My contribution goes beyond direct translation. It involves reviewing interface texts in their actual application context, developing consistent Albanian technical terminology, preserving placeholders and application behavior, and maintaining linguistic accuracy across successive releases.
+My contribution goes beyond direct translation. It involves reviewing interface texts in their actual application context, developing consistent Albanian technical terminology, preserving placeholders and respecting the application's existing behavior, and maintaining linguistic consistency across successive releases.
 
-**17 Albanian localization pull requests have been merged into the upstream XKNX Editor project**, extending Albanian-language support across multiple features and releases.
+**22 Albanian localization pull requests have been merged into the upstream XKNX Editor project**, extending Albanian-language support across multiple features and releases.
 
 I have also contributed to the Albanian localization of the XKNX Editor integration for Home Assistant, helping maintain a consistent language experience across both environments.
 
-Recent contributions: [XKNX Editor #419](https://github.com/XKNX/xknx-editor/pull/419) · [Home Assistant integration #6](https://github.com/XKNX/xknx-editor-ha-integration/pull/6)
-
+Latest contributions: [XKNX Editor #2213](https://github.com/XKNX/xknx-editor/pull/2213) · [Home Assistant integration #6](https://github.com/XKNX/xknx-editor-ha-integration/pull/6)
 ---
 
 ## Languages: 🇦🇱 🇩🇪 🇬🇧
