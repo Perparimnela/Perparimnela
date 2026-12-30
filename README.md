@@ -23,7 +23,7 @@ I believe diversity — of perspectives, disciplines and technologies — is a s
 
 ## Selected Projects
 
-### dIb KNX
+### dib-KNX
 
 A macOS application for inspecting KNX project files, applying structured technical validation rules and generating detailed reports. Its ongoing development is expanding toward persistent project management and a multilingual environment for KNX analysis.
 
@@ -45,21 +45,21 @@ An evolving CV creation platform combining a browser-based editor with a compani
 
 Some of my ongoing work remains private while ideas and foundations are being developed. These descriptions outline each project's direction without exposing implementation details. Parts of this work may become public in the future, creating opportunities for review, collaboration and community contribution.
 
-### dIb Remote
+### dib-Remote
 
 A private macOS and iPhone project exploring a wireless remote-input experience for Mac. It focuses on touch-based pointer control and text input through a local network connection.
 
-### dib DNS
+### dib-DNS
 
 A lightweight macOS utility for managing DNS configurations and switching between DNS services, with an emphasis on privacy, simplicity and predictable network behavior.
 
-### dIb Intelligence
+### dib Intelligence
 
 An early-stage personal voice-assistant concept for macOS. It explores voice-driven interaction and user-directed assistance with computer tasks; the project is currently focused on its foundations and design.
 
 ### KNX Protocol & Tooling Research
 
-A private research track involving established open-source KNX engineering tools and protocol libraries, including OpenETS and its supporting KNX library. The focus is on understanding implementations, interoperability and potential maintenance improvements, while respecting the work and licenses of the original authors.
+A private, independent research initiative exploring the KNX ecosystem and opportunities for original tooling. Its long-term aim is to develop practical work that can support KNX users and make a meaningful contribution to the wider community. Further details will be shared when the work is ready.
 
 ---
 
