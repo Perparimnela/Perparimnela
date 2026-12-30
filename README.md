@@ -53,7 +53,7 @@ A private macOS and iPhone project exploring a wireless remote-input experience 
 
 A lightweight macOS utility for managing DNS configurations and switching between DNS services, with an emphasis on privacy, simplicity and predictable network behavior.
 
-### dib Intelligence
+### dib-Intelligence
 
 An early-stage personal voice-assistant concept for macOS. It explores voice-driven interaction and user-directed assistance with computer tasks; the project is currently focused on its foundations and design.
 
