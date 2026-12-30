@@ -27,9 +27,9 @@ I believe diversity — of perspectives, disciplines and technologies — is a s
 
 A macOS application for inspecting KNX project files, applying structured technical validation rules and generating detailed reports. Its ongoing development is expanding toward persistent project management and a multilingual environment for KNX analysis.
 
-### dib-Emulator
+### dib-Emulium
 
-An experimental macOS project exploring a custom runtime for Windows x64 applications, without Wine or virtual machines. Current work focuses on executable analysis, the PE loading architecture and the foundations required for native execution.
+An experimental macOS project exploring a dedicated runtime for Windows x86-64 software. Its research focuses on application compatibility and the foundations for executing Windows applications within the macOS environment.
 
 ### GhostNinja
 
@@ -38,6 +38,28 @@ A native macOS experiment combining a transparent desktop interface with researc
 ### Ultra Instinct CV
 
 An evolving CV creation platform combining a browser-based editor with a companion native macOS application. Its focus includes structured CV documents, visual editing and native document and image export.
+
+---
+
+## Private Research & Development
+
+Some of my ongoing work remains private while ideas and foundations are being developed. These descriptions outline each project's direction without exposing implementation details. Parts of this work may become public in the future, creating opportunities for review, collaboration and community contribution.
+
+### dIb Remote
+
+A private macOS and iPhone project exploring a wireless remote-input experience for Mac. It focuses on touch-based pointer control and text input through a local network connection.
+
+### dib DNS
+
+A lightweight macOS utility for managing DNS configurations and switching between DNS services, with an emphasis on privacy, simplicity and predictable network behavior.
+
+### dIb Intelligence
+
+An early-stage personal voice-assistant concept for macOS. It explores voice-driven interaction and user-directed assistance with computer tasks; the project is currently focused on its foundations and design.
+
+### KNX Protocol & Tooling Research
+
+A private research track involving established open-source KNX engineering tools and protocol libraries, including OpenETS and its supporting KNX library. The focus is on understanding implementations, interoperability and potential maintenance improvements, while respecting the work and licenses of the original authors.
 
 ---
 
