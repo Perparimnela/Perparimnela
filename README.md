@@ -9,15 +9,7 @@
 
 <p align="center"><strong>Electrical Technology · Intelligent Systems · Open-Source Innovation</strong></p>
 
-I'm an electrical technician focused on the intersection of electrical technology, software and intelligent infrastructure. My interests span KNX and smart-building automation, advanced connected networks, native macOS software and AI-assisted technologies.
-
-I'm interested in how open, interoperable systems can connect devices, platforms and people — and how ideas from different disciplines can combine into practical technology.
-
-Looking ahead, I want to contribute to a more advanced and interconnected technological ecosystem: intelligent infrastructure and networks that can communicate, adapt and evolve as technologies converge.
-
-**Diversity is Brilliant.**
-
-I believe diversity — of perspectives, disciplines and technologies — is a source of innovation. The strongest ideas often emerge when different approaches meet. This belief shapes what I build, what I learn and how I approach the future of technology.
+I work at the intersection of electrical engineering, software development, and intelligent infrastructure, with interests spanning KNX, interoperable systems, and emerging technologies.
 
 ---
 
@@ -84,11 +76,11 @@ Latest contributions: [XKNX Editor #2213](https://github.com/XKNX/xknx-editor/pu
 
 ## Shqip
 
-Përfaqësoj Elektroteknikën dhe më tërheq ndërthurja e teknologjisë elektrike, programeve kompjuterike dhe infrastrukturës inteligjente. Interesat e mia shtrihen nga automatizimi i ndërtesave dhe teknologjia KNX, deri te rrjetet e avancuara, sistemet e ndërveprueshme dhe teknologjitë e inteligjencës artificiale.
+Përfaqësoj Elektroteknikën dhe më tërheq ndërthurja e teknologjisë elektrike, programeve kompjuterike dhe infrastrukturës inteligjente. Interesat e mia përfshijnë automatizimin e ndërtesave dhe teknologjinë KNX, rrjetet e avancuara, sistemet e ndërveprueshme dhe inteligjencën artificiale.
 
 Synimi im është të kontribuoj në zhvillimin e një ekosistemi teknologjik më të avancuar dhe të ndërlidhur, ku infrastruktura dhe rrjetet inteligjente mund të komunikojnë, përshtaten dhe evoluojnë së bashku me teknologjitë e së ardhmes.
 
-**Diversity is Brilliant** nuk është thjesht një simbol. Është një bindje: diversiteti i ideve, disiplinave dhe perspektivave krijon mundësi; ndërthurja e tyre sjell inovacion; dhe bashkëpunimi hap rrugën drejt së ardhmes.
+**Diversity is Brilliant** (dib) nuk është thjesht një simbol. Është një bindje: diversiteti i ideve, disiplinave dhe perspektivave krijon mundësi, bashkëveprimi i tyre sjell inovacion, dhe bashkëpunimi hap rrugën drejt së ardhmes.
 
 ---
 
