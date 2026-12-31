@@ -80,7 +80,7 @@ Përfaqësoj Elektroteknikën dhe më tërheq ndërthurja e teknologjisë elektr
 
 Synimi im është të kontribuoj në zhvillimin e një ekosistemi teknologjik më të avancuar dhe të ndërlidhur, ku infrastruktura dhe rrjetet inteligjente mund të komunikojnë, përshtaten dhe evoluojnë së bashku me teknologjitë e së ardhmes.
 
-**Diversity is Brilliant** (dib) nuk është thjesht një simbol. Është një bindje: diversiteti i ideve, disiplinave dhe perspektivave krijon mundësi, bashkëveprimi i tyre sjell inovacion, dhe bashkëpunimi hap rrugën drejt së ardhmes.
+**Diversity is Brilliant** (dib) nuk është thjesht një simbol. Është një bindje: diversiteti i ideve, disiplinave dhe perspektivave krijon mundësi, bashkëveprimi i tyre sjell inovacion dhe bashkëpunimi hap rrugën drejt së ardhmes.
 
 ---
 
@@ -90,7 +90,7 @@ Ich stehe für Elektrotechnik und interessiere mich besonders für das Zusammens
 
 Mein Ziel ist es, zur Entwicklung eines fortschrittlicheren und stärker vernetzten technologischen Ökosystems beizutragen, in dem intelligente Infrastrukturen und Netzwerke miteinander kommunizieren, sich anpassen und sich gemeinsam mit den Technologien der Zukunft weiterentwickeln können.
 
-**Diversity is Brilliant** (dib) ist mehr als nur ein Symbol. Es ist eine Überzeugung, dass die Vielfalt von Ideen, Disziplinen und Perspektiven Möglichkeiten schafft, dass ihr Zusammenspiel Innovation fördert und dass Zusammenarbeit den Weg in die Zukunft öffnet.
+**Diversity is Brilliant** (dib) ist mehr als nur ein Symbol. Es ist die Überzeugung, dass die Vielfalt von Ideen, Disziplinen und Perspektiven neue Möglichkeiten eröffnet, dass ihr Zusammenspiel Innovation hervorbringt und dass Zusammenarbeit den Weg in die Zukunft ebnet.
 
 ---
 
